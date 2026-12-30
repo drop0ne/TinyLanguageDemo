@@ -1,0 +1,6 @@
+/build/
+/build-san/
+__pycache__/
+*.py[cod]
+*.log
+/trial-*/
